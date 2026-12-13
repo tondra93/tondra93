@@ -18,15 +18,12 @@
 
 ## 👋 About me
 
-I'm a software engineer based in **Sylhet, Bangladesh**, and I build and ship production mobile software. My apps are live on both the **App Store** and **Google Play**, and I own the whole path to release: CI/CD-ready builds, versioning, store compliance, deployment and post-release updates.
+I'm a software engineer based in **Sylhet, Bangladesh**, and I build and ship production ready mobile applications. My apps are live on both the **App Store** and **Play Store**, and I own the whole path to release: CI/CD-ready builds, versioning, store compliance, deployment and post-release updates.
 
 I use AI tools (Cursor, Copilot, Claude Code, Codex) to move faster, but I treat their output as a draft. It gets read, tested and corrected before it ships. I read requirements closely, catch risks and gaps early, and explain my technical decisions clearly in writing.
 
-- 📱 Currently a **Junior Software Engineer at InfancyIT**
-- 🧠 Solved **600+ algorithmic problems**, so the fundamentals are solid
+- 📱 Currently looking for new opportunities
 - 🎓 B.Sc. in CSE, **Shahjalal University of Science and Technology**
-- 📄 Research published at **INDONLP** (collaboration with the University of British Columbia)
-- 🌱 Currently extending my front-end skills into **React Native**
 
 ---
 
