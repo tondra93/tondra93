@@ -43,7 +43,7 @@ I use AI tools (Cursor, Copilot, Claude Code, Codex) to move faster, but I treat
 
 | Area | What I work with |
 | :-- | :-- |
-| **Application development** | Flutter, React Native, Expo, native Swift (iPhone & iPad), cross-platform architecture |
+| **Application development** | Flutter, React Native, Expo, Swift, cross-platform architecture |
 | **State management** | Riverpod, Bloc |
 | **Backend & APIs** | REST API integration, JWT authentication, Docker (basic) |
 | **Databases** | PostgreSQL, MySQL |
@@ -68,32 +68,15 @@ I use AI tools (Cursor, Copilot, Claude Code, Codex) to move faster, but I treat
 | **Waqt: Prayer Times, Fajr Alarm** | Native iPhone & iPad app for prayer times and Fajr alarms | Swift | [App Store](https://apps.apple.com/ae/app/waqt-prayer-times-fajr-alarm/id6830818851) |
 | **Color Joy: Learn and Play** | Native iOS learning and play app | Swift | [App Store](https://apps.apple.com/us/app/color-joy-alphabet-games/id6824636743) |
 | **MySUST** | Campus app with REST API integration and Riverpod state management | Flutter · Riverpod · REST | [Play Store](https://play.google.com/store/apps/details?id=edu.sust.mysust) · [App Store](https://apps.apple.com/app/mysust/id6459148385) |
-| **Footix** | FIFA World Cup live scores, fixtures and history | Flutter · REST | [Play Store](https://play.google.com/store/apps/details?id=com.infancyit.footix) |
-
-### In the pipeline
-
-| App | What it is | Stack | Status |
-| :-- | :-- | :-- | :-- |
-| **Wali Woo** | Matrimony app with structured data handling and clean UI/UX | Flutter | Final stages before Play Store & App Store release |
-| **Get Smart Babies** | Interactive learning app for kids, focused on engaging UI and smooth navigation | Flutter | Preparing for store release |
-
+| **Footix** | FIFA World Cup live scores, fixtures and history | React Native, Expo | [Play Store](https://play.google.com/store/apps/details?id=com.infancyit.footix) |
 ---
-
-## 🧪 Other projects
-
-- 🎟️ **Ticket Booking System**: a console application in Go that uses data structures and algorithms for reservation logic.
-- 📎 **PDF Merger**: a command-line tool in Go for merging multiple PDFs, built around efficient file I/O.
-- 🔬 **Multimodal Hateful Meme Detection** (thesis): research with the University of British Columbia, published in INDONLP. I applied machine learning to multimodal data structuring and classification.
-
----
-
 ## 🏆 Achievements
 
 - 🥇 **Champion, HackNSU Season 4**: built an advanced e-ticketing system (React, Express, Flutter, MySQL)
 - 🥉 **2nd Runner-Up, Mobile/App Game Development**: an ed-tech app concept for autistic children
 - 🏅 **29th Place**, DataVerse Challenge, ITVerse 2023
 - 🏅 **24th Place**, National Girls' Programming Contest, 2019
-
+  
 ---
 
 ## 📊 GitHub stats
@@ -111,7 +94,7 @@ I use AI tools (Cursor, Copilot, Claude Code, Codex) to move faster, but I treat
 
 ### 📬 Let's build something
 
-I'm open to conversations about mobile engineering roles and projects. Reach me at **tondranahian@gmail.com**.
+I'm open to conversations about software engineering roles and projects. Reach me at **tondranahian@gmail.com**.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:2563eb,100:0f172a&section=footer" width="100%" alt="" />
 
